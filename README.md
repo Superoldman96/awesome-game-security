@@ -480,7 +480,7 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 - https://github.com/ant4g0nist/lisa.py [MCP for LLDB]
 - https://github.com/droidrun/droidrun [MCP for Android]
 - https://github.com/un4ckn0wl3z/MemMCP [Cheat Engine-like but MCP]
-- https://github.com/Eruditi/CE-MCP-Plugin [MCP for Cheat Engine]
+- https://github.com/gmh5225/CE-MCP-Plugin [MCP for Cheat Engine]
 - https://github.com/miscusi-peek/cheatengine-mcp-bridge [MCP for Cheat Engine]
 - https://github.com/gmh5225/cheatengine-mcp-bridge [MCP for Cheat Engine]
 - https://github.com/illegal-instruction-co/processhacker-mcp [MCP for runtime analysis and process hacking; ProcessHacker for AI agents, extensible with DLL plugins]
@@ -1622,7 +1622,7 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 - https://github.com/gmh5225/CE-Examples [Some Examples]
 - [Porting ce's monodatacollector to android/ios](https://github.com/gmh5225/frida-il2cpp-datacollector)
 - https://github.com/gmh5225/wasm-ceserver [Analyzing WebAssembly]
-- https://github.com/Eruditi/CE-MCP-Plugin [MCP for Cheat Engine]
+- https://github.com/gmh5225/CE-MCP-Plugin [MCP for Cheat Engine]
 
 > Injection:Windows
 - https://github.com/gmh5225/awesome-injection [awesome injection]
